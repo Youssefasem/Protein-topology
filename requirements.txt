@@ -5,3 +5,4 @@ biopython
 ripser
 persim
 torch
+rdkit
