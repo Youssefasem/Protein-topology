@@ -1,6 +1,6 @@
 Protein–Ligand Binding Pocket Topology (TDA on PDB: 1HSG)
 
-An exploratory tutorial and code walkthrough demonstrating how Topological Data Analysis (TDA) — specifically Persistent Homology — can be applied to 3D protein–ligand crystal structures using Biopython, ripser, persim, and PyTorch.
+An exploratory tutorial and code walkthrough demonstrating how Topological Data Analysis (TDA) — specifically Persistent Homology — can be applied to 3D protein–ligand crystal structures using **Biopython**, **ripser**, **persim**, **RDKit**, and **PyTorch**.
 
 Using HIV-1 Protease complexed with Indinavir (PDB ID: 1HSG) as a case study, the notebook shows how to extract geometric and chemical descriptors from a binding site and prepare them for machine learning and deep learning models.
 
