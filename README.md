@@ -26,6 +26,7 @@ Synthetic In-Silico Ablation: Artificially removes the catalytic ASP 25 dyad to 
 
 PyTorch Multi-Modal Demo (TopoChemNet): Minimal two-branch architecture fusing 2-channel Persistence Images (2D CNN) with chemistry contact features (MLP).
 
+I used AI to help write and document parts of the code, while I picked what to explore, worked through the math, and checked the scientific assumptions.
 Quick Start
 
 pip install -r requirements.txt
